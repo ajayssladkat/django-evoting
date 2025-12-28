@@ -1,0 +1,66 @@
+
+
+{% block content %}
+
+<head>
+
+        <style>
+            #customers {
+            font-family: Arial, Helvetica, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+            }
+            
+            #customers td, #customers th {
+            border: 3px solid #16041f;
+            padding: 8px;
+            text-align: center;
+            }
+            
+            #customers tr:nth-child(even){background-color: #e8c3c3;text-align: center}
+            #customers tr:nth-child(odd){background-color: #e8d3c3;text-align: center}
+            #customers tr:hover {background-color: #c17a16;text-align: center;text}
+            
+            #customers th {
+            padding-top: 12px;
+            padding-bottom: 12px;
+            text-align: center;
+            background-color: #6666ff;
+            color: white;
+            }
+
+    .blink-bg{
+		color: #fff;
+		padding: 10px;
+		display: inline-block;
+		border-radius: 5px;
+		animation: blinkingBackground 2s infinite;
+        	}
+	@keyframes blinkingBackground{
+		0%		{ background-color: #7b030b;}
+		40%		{ background-color: #d91616;}
+		50%		{ background-color: #d23f3f;}
+		75%		{ background-color: #d18181;}
+		90%		{ background-color: #f4c5c5;}
+	    }        
+
+        
+
+</style>
+
+</head>
+
+      
+
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
+<center>
+        <H1 class="blink-bg"><i> <b>"Attack detected" </i> <br> </b> <i> You are not allowed to view this page. </i></H1>
+</center>        
+
+{% endblock %}
+
+

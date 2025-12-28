@@ -1,0 +1,63 @@
+{% extends "todo/base.html" %}
+{% block content %}
+{%load static%}
+
+<head>
+
+        <style>
+            #customers {
+            font-family: Arial, Helvetica, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+            }
+            
+            #customers td, #customers th {
+            border: 2px solid #0e0d0d;
+            padding: 8px;
+            text-align: center
+            }
+            
+            #customers tr:nth-child(even){background-color: #f2f2f2;text-align: center}
+            #customers tr:nth-child(odd){background-color: #d5d5d4;text-align: center}
+            #customers tr:hover {background-color: #8d8c8c;text-align: center;text}
+            
+            #customers th {
+            padding-top: 12px;
+            padding-bottom: 12px;
+            text-align: center;
+            background-color: #8484f8;
+            color: white;
+            text-align: center
+            }
+
+    .blink-bg{
+		color: #fff;
+		padding: 20px;
+		display: inline-block;
+		border-radius: 30px;
+		animation: blinkingBackground 2s infinite;
+        	}
+	    @keyframes blinkingBackground{
+		25%		{ background-color: #e7cf83;}
+		/* 25%		{ background-color: #83bc4d;}
+		50%		{ background-color: #289c6e;}
+		75%		{ background-color: #206da0;}
+		100%	{ background-color: #ad1650;} */
+	    }        
+
+        </style>
+</head>
+
+<br><br><br>
+
+<div class="row justify-content-center mt-8">
+    <div class="col-md-6">
+            <div class="blink-bg"> <h2>{{msg}}</h2> </div>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+

@@ -1,0 +1,73 @@
+{% extends "todo/base.html" %}
+
+{% block content %}
+{% load static %}
+
+<br>
+    <br>
+    {% if msg %}
+      <div class="alert alert-success" role="alert">
+          <b> {{ msg }} </b>
+      </div>
+    {% endif %}
+
+    <br>
+
+    <div class="w3-content w3-section" style="max-width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a1.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a2.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a3.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a4.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a5.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a6.jpg' %}" style="height:400px;width:100%">
+        <img class="mySlides w3-animate-right" src="{% static 'img/a7.jpg' %}" style="height:400px;width:100%">
+    </div>
+
+
+    <br>
+<div class="row justify-content-center mt-5">
+        <div class="col-md-10 text-center">
+
+                 <h1 style="color:rgb(233, 233, 31); text-align: center;">e-Voting System</h1>
+        <h2 style="color:rgb(0, 13, 4); text-align: justify;">
+        
+                Voting is a complex process with a lot depending on it. 
+
+                Building an e-voting system that can guarantee anonymity, verifiability, and transparency together is a challenging task.
+
+                Continuous efforts are being made to improve the voting system to achieve these properties. 
+
+                Recently, blockchain has hit the technology space with many promises, especially to make verifiable and transparent decentralized systems. 
+
+                However, a major challenge faced with blockchain-based e-voting systems is to achieve the users’ anonymity while ensuring only authorized voters should be able to vote, and that too only once. 
+
+                To address these issues, this project proposes a blockchain-based e-voting system with secret contracts. 
+
+                We have used python (django framework) to design secret contracts. The proposed system meets most of the features required to conduct free and fair voting electronically.        
+        
+        </h2>
+
+        <br><br><br><br><br>
+        </div>
+    </div>
+
+    <script>
+        var myIndex = 0;
+        carousel();
+        
+        function carousel() {
+          var i;
+          var x = document.getElementsByClassName("mySlides");
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";  
+          }
+          myIndex++;
+          if (myIndex > x.length) {myIndex = 1}    
+          x[myIndex-1].style.display = "block";  
+          setTimeout(carousel, 1500);    
+        }
+    </script>
+
+
+
+{% endblock %}
